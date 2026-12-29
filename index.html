@@ -28,6 +28,7 @@ nav .me{font-weight:700}
 .hero{position:relative;background:var(--lake) url(img/bogota-aerial.jpg) center 42%/cover;color:#fff}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,#0b3c6f00 0 60%,#0b3c6f),linear-gradient(to right,#0b3c6feb 0,#0b3c6fbf 45%,#0b3c6f1f 90%)}
 .hero .in{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(500px,72vh,680px);padding-block:72px 44px}
+.hero small{position:absolute;right:max(16px,4vw);bottom:14px;font-size:13px}
 .hero h1{max-width:12em;text-wrap:balance}
 .hero p{margin-top:18px;max-width:38em}
 .hero .go{align-self:flex-start;background:#fff;color:var(--lake)}
@@ -36,7 +37,8 @@ nav .me{font-weight:700}
 .go{display:inline-block;background:var(--lake);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;margin-top:24px}
 .go:hover{background:var(--ink)}
 .lead{background:var(--lake);color:#fff}
-.lead .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:22px;gap:14px 24px}
+.lead .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:clamp(36px,5vw,60px);gap:18px 24px}
+.lead h2{grid-column:1/-1}
 .lead a{text-decoration:none;font-weight:700;line-height:1.3;display:block}
 .lead a:hover{text-decoration:underline}
 .lead span{display:block;font-weight:400;font-size:15px}
@@ -54,12 +56,12 @@ dt{color:var(--soft)}
 .sal{grid-template-columns:minmax(0,387fr) minmax(0,682fr) minmax(0,464fr)}
 .ax{grid-template-columns:minmax(0,5fr) minmax(0,2fr);align-items:end}
 .one img{max-width:980px;margin:auto}
-.res{background:var(--lake);color:#fff;padding-block:clamp(48px,7vw,88px)}
+.res{background:#f1f6fa;padding-block:clamp(48px,7vw,88px)}
 .res .big{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 56px;margin-bottom:44px}
 .res .big p{margin-top:16px}
 .res ul{list-style:none;padding:0;align-self:end}
-.res li{display:flex;align-items:baseline;gap:14px;padding:10px 0;border-top:1px solid #4f7aa6}
-.res li b{font-size:34px;line-height:1;color:var(--leaf);min-width:1.9em}
+.res li{display:flex;align-items:baseline;gap:14px;padding:10px 0;border-top:1px solid #c3d3e2}
+.res li b{font-size:34px;line-height:1;color:var(--lake);min-width:1.9em}
 .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
 .more p{margin-top:8px;font-size:16px}
 .exp{padding-block:clamp(48px,7vw,88px)}
@@ -93,16 +95,45 @@ dialog button{font:inherit;font-weight:700;border:0;background:var(--lake);color
 </style>
 </head>
 <body>
-<nav><div class="in"><a class="me" href="#top">Natalia Acosta Bello</a><div><a href="#projects">Projects</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="in"><a class="me" href="#top">Natalia Acosta Bello</a><div><a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div></nav>
 <main id="top">
 <header class="hero"><div class="in">
 <h1>Natalia Carolina Acosta Bello</h1>
 <p>Architect and urban planner with more than six years in local government, university research and international design teams. I work on land-use planning, public space, and how cities live with their water and their energy.</p>
 <p>Currently in the MSc Urban Management at Technische Universität Berlin on a DAAD scholarship.</p>
 <a class="go" href="#projects">See the projects</a>
+<small>Bogotá. Photo: Natalia Acosta Bello</small>
 </div></header>
 
-<div class="lead" id="projects"><div class="in">
+<section class="res" id="research"><div class="in">
+<div class="big"><div><h2>Research: data centres and city planning in Bogotá</h2>
+<p>My master’s thesis, in progress at TU Berlin, asks how the disconnection between land-use planning and electricity planning shapes where data centres locate, and how they connect to the grid around Bogotá.</p>
+<p>It combines an inventory of facilities, interviews, geospatial analysis and a review of planning and energy policy.</p></div>
+<ul><li><b>12</b> interviews held for the thesis</li><li><b>2nd</b> prize, Exploradatos Bogotá, for open-data analysis</li><li><b>5</b> students supervised in Water + City II</li></ul></div>
+<div class="more">
+<div><h3>An idea I proposed: planning research with universities, 2025</h3><p>At the District Planning Secretariat I proposed a collaboration with universities on urban renewal policy. I convinced a master’s programme director at the National University of Colombia and my own director to support it, then led and coordinated the work.</p></div>
+<div><h3>Water + City I and II, National University of Colombia</h3><p>Research on Bogotá’s wetlands (2018–19), then on water-sensitive city policy (2020–21). I wrote the second report, which the university published in book form.</p></div>
+<div><h3>Exploradatos Bogotá, 2023</h3><p>Analysis of public space and trees per person in each locality, to measure progress on SDG target 11.7: access to green and public space for everyone.</p></div>
+<div><h3>Studies at TU Berlin</h3><p>Water and energy impacts of a hyperscale data centre in Wisconsin (group work), Bogotá’s cut-flower region, integration of Venezuelan migrants, and urban food forests.</p></div>
+</div></div></section>
+
+<section class="exp" id="experience"><div class="in">
+<h2>Experience</h2>
+<div class="job"><span>Feb–Nov 2025, Oct 2022–Dec 2023</span><h3>Urban Planner</h3><p>District Planning Secretariat, Bogotá. Local planning and urban renewal regulation, geospatial analysis and community workshops.</p></div>
+<div class="job"><span>2024</span><h3>Senior Urban Designer</h3><p>Arquitectonica GEO, Miami and Bogotá. Led five public-space projects in Vietnam and the United States, with two international teams in different time zones.</p></div>
+<div class="job"><span>Sep 2021–Sep 2022</span><h3>Urban Designer</h3><p>Bermúdez Arquitectos, Bogotá. Seven projects with nature-based solutions, including public space for universities and housing.</p></div>
+<div class="job"><span>Jan–Sep 2021</span><h3>Landscape Designer</h3><p>Paissá Waterscapes, Granada and Bogotá. Biopools, biofilters and rainwater harvesting in four projects, including the WCS research headquarters in Sucre, Colombia.</p></div>
+<div class="job"><span>2019–2021</span><h3>Architect</h3><p>Design offices in Bogotá</p></div>
+<div class="facts">
+<div><h3>Education</h3><p>MSc Urban Management, TU Berlin, since 2025 (DAAD scholarship)</p><p>Bachelor of Architecture, National University of Colombia, 2019</p><p>Exchange year, ENSA Paris La Villette, 2016–17, with a research fellowship and fieldwork in Paraguay</p></div>
+<div><h3>Languages</h3><p>Spanish, native</p><p>English C1, French B2, German A2</p></div>
+<div><h3>Software</h3><p>ArcGIS, QGIS, AutoCAD, Revit, Rhinoceros, SketchUp, InDesign, Illustrator, Photoshop, Lightroom, Excel, Word, PowerPoint, Microsoft Project, ClickUp</p></div>
+<div><h3>How I work</h3><p>Teamwork in international and interdisciplinary teams, responsibility in managing project timelines, empathy and active listening with communities, initiative, and adaptability across public, private and academic settings</p></div>
+<div><h3>Further training</h3><p>Landscape Leadership, WageningenX, 2021</p><p>Landscape Ecology, ETHX, 2020</p><p>Rethink the City, DelftX, 2020</p></div>
+<div><h3>Volunteering</h3><p>Ecological restoration, Cerros de Bogotá Foundation, 2023</p><p>Rapporteur, Global Landscapes Forum Amazonia, 2021</p><p>Lecturer, Water + City international workshops, 2017 and 2018</p></div>
+</div></div></section>
+
+<div class="lead" id="projects"><div class="in"><h2>Projects</h2>
 <a href="#brazo-salitre">Brazo Salitre Urban Forest<span>Participation, 2025</span></a>
 <a href="#southeast">Southeast Sector, Decree 524<span>Planning regulation, 2022–23</span></a>
 <a href="#dctib">Science and Technology District<span>Master plan competition, 2022</span></a>
@@ -157,39 +188,11 @@ dialog button{font:inherit;font-weight:700;border:0;background:var(--lake);color
 <figure class="one"><button><img src="img/wetland-history.jpg" style="mix-blend-mode:multiply" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015"></button><figcaption class="cap" style="text-align:center">Hills and wetlands in 1650 BC and in 2015. Data: elespectador.com, 2016</figcaption></figure>
 </div></div></section>
 
-<section class="res" id="research"><div class="in">
-<div class="big"><div><h2>Research: data centres and city planning in Bogotá</h2>
-<p>My master’s thesis, in progress at TU Berlin, asks how the disconnection between land-use planning and electricity planning shapes where data centres locate, and how they connect to the grid around Bogotá.</p>
-<p>It combines an inventory of facilities, interviews, geospatial analysis and a review of planning and energy policy.</p></div>
-<ul><li><b>12</b> interviews held for the thesis</li><li><b>2nd</b> prize, Exploradatos Bogotá, for open-data analysis</li><li><b>5</b> students supervised in Water + City II</li></ul></div>
-<div class="more">
-<div><h3>An idea I proposed: planning research with universities, 2025</h3><p>At the District Planning Secretariat I proposed a collaboration with universities on urban renewal policy. I convinced a master’s programme director at the National University of Colombia and my own director to support it, then led and coordinated the work.</p></div>
-<div><h3>Water + City I and II, National University of Colombia</h3><p>Research on Bogotá’s wetlands (2018–19), then on water-sensitive city policy (2020–21). I wrote the second report, which the university published in book form.</p></div>
-<div><h3>Exploradatos Bogotá, 2023</h3><p>Analysis of public space and trees per person in each locality, to measure progress on SDG target 11.7: access to green and public space for everyone.</p></div>
-<div><h3>Studies at TU Berlin</h3><p>Water and energy impacts of a hyperscale data centre in Wisconsin (group work), Bogotá’s cut-flower region, integration of Venezuelan migrants, and urban food forests.</p></div>
-</div></div></section>
-
-<section class="exp" id="experience"><div class="in">
-<h2>Experience</h2>
-<div class="job"><span>Feb–Nov 2025, Oct 2022–Dec 2023</span><h3>Urban Planner</h3><p>District Planning Secretariat, Bogotá. Local planning and urban renewal regulation, geospatial analysis and community workshops.</p></div>
-<div class="job"><span>2024</span><h3>Senior Urban Designer</h3><p>Arquitectonica GEO, Miami and Bogotá. Led five public-space projects in Vietnam and the United States, with two international teams in different time zones.</p></div>
-<div class="job"><span>Sep 2021–Sep 2022</span><h3>Urban Designer</h3><p>Bermúdez Arquitectos, Bogotá. Seven projects with nature-based solutions, including public space for universities and housing.</p></div>
-<div class="job"><span>Jan–Sep 2021</span><h3>Landscape Designer</h3><p>Paissá Waterscapes, Granada and Bogotá. Biopools, biofilters and rainwater harvesting in four projects, including the WCS research headquarters in Sucre, Colombia.</p></div>
-<div class="job"><span>2019–2021</span><h3>Architect</h3><p>Design offices in Bogotá</p></div>
-<div class="facts">
-<div><h3>Education</h3><p>MSc Urban Management, TU Berlin, since 2025 (DAAD scholarship)</p><p>Bachelor of Architecture, National University of Colombia, 2019</p><p>Exchange year, ENSA Paris La Villette, 2016–17, with a research fellowship and fieldwork in Paraguay</p></div>
-<div><h3>Languages</h3><p>Spanish, native</p><p>English C1, French B2, German A2</p></div>
-<div><h3>Software</h3><p>ArcGIS, QGIS, AutoCAD, Revit, Rhinoceros, SketchUp, InDesign, Illustrator, Photoshop, Lightroom, Excel, Word, PowerPoint, Microsoft Project, ClickUp</p></div>
-<div><h3>How I work</h3><p>Teamwork in international and interdisciplinary teams, responsibility in managing project timelines, empathy and active listening with communities, initiative, and adaptability across public, private and academic settings</p></div>
-<div><h3>Further training</h3><p>Landscape Leadership, WageningenX, 2021</p><p>Landscape Ecology, ETHX, 2020</p><p>Rethink the City, DelftX, 2020</p></div>
-<div><h3>Volunteering</h3><p>Ecological restoration, Cerros de Bogotá Foundation, 2023</p><p>Rapporteur, Global Landscapes Forum Amazonia, 2021</p><p>Lecturer, Water + City international workshops, 2017 and 2018</p></div>
-</div></div></section>
-
 <section class="end" id="contact"><div class="in"><h2>Get in touch</h2>
 <p>I am open to new opportunities and collaborations in urban planning, public policy, research and urban design. Write to me by email or on LinkedIn. References are available on request.</p>
 <p class="links"><a href="mailto:acosta.bello@campus.tu-berlin.de">acosta.bello@campus.tu-berlin.de</a><a href="https://www.linkedin.com/in/natalia-carolina-acosta-bello-1817b9186/">LinkedIn</a></p></div></section>
 </main>
-<footer class="in"><p>Image credits: District Planning Secretariat of Bogotá (Brazo Salitre, Southeast Sector); Bermúdez Arquitectos and OMA (Science, Technology and Innovation District); Natalia Acosta Bello (Wetland and Housing).</p></footer>
+<footer class="in"><p>Image credits: District Planning Secretariat of Bogotá (Brazo Salitre, Southeast Sector); Bermúdez Arquitectos and OMA (Science, Technology and Innovation District); Natalia Acosta Bello (header photo, Wetland and Housing).</p></footer>
 <dialog id="view"><form method="dialog"><span id="cap"></span><button>Close</button></form><img id="full" alt=""></dialog>
 <script>
 {
