@@ -28,7 +28,7 @@ nav .me{font-weight:700}
 .hero{position:relative;background:var(--lake) url(img/bogota-aerial.jpg) center 42%/cover;color:#fff}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,#0b3c6f00 0 60%,#0b3c6f),linear-gradient(to right,#0b3c6feb 0,#0b3c6fbf 45%,#0b3c6f1f 90%)}
 .hero .in{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(500px,72vh,680px);padding-block:72px 44px}
-.hero small{position:absolute;right:max(16px,4vw);bottom:14px;font-size:13px}
+.hero small{position:absolute;right:max(16px,4vw);bottom:14px;font-size:11px}
 .hero h1{max-width:12em;text-wrap:balance}
 .hero p{margin-top:18px;max-width:38em}
 .hero .go{align-self:flex-start;background:#fff;color:var(--lake)}
@@ -89,6 +89,7 @@ dialog button{font:inherit;font-weight:700;border:0;background:var(--lake);color
 .job{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:820px){.sal{grid-template-columns:minmax(0,387fr) minmax(0,464fr)}.sal figure:nth-child(2){order:3;grid-column:1/-1}}
+figcaption sup{line-height:0}figcaption sup a{text-decoration:none;padding:6px 6px 6px 1px}
 @media(max-width:560px){.two,.sal,.ax{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){nav .me{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -147,9 +148,9 @@ dialog button{font:inherit;font-weight:700;border:0;background:var(--lake);color
 <p>We held five workshops of about 50 people each and two urban walks, with residents, universities and public bodies.</p>
 <p>The result is a booklet with the projects residents asked for. The main one is a pedestrian crossing on Avenida La Esmeralda, to connect the forest with its neighbourhoods.</p></div></div>
 <div class="pics sal">
-<figure><button><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></button><figcaption class="cap">Community session in the forest. © District Planning Secretariat of Bogotá</figcaption></figure>
-<figure><button><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the Brazo Salitre forest with four stops"></button><figcaption class="cap">Map of the urban walk and what residents raised at each stop (in Spanish). © District Planning Secretariat of Bogotá</figcaption></figure>
-<figure><button><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></button><figcaption class="cap">The booklet of recommendations. © District Planning Secretariat of Bogotá</figcaption></figure>
+<figure><button><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></button><figcaption class="cap">Community session in the forest<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the Brazo Salitre forest with four stops"></button><figcaption class="cap">Map of the urban walk and what residents raised at each stop (in Spanish)<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></button><figcaption class="cap">The booklet of recommendations<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 </div></div></section>
 
 <section class="proj" id="southeast" style="background:#f1f6fa"><div class="in">
@@ -159,8 +160,8 @@ dialog button{font:inherit;font-weight:700;border:0;background:var(--lake);color
 <p>The sector is among the most underserved in the city, sits close to rural land and is key to protecting Bogotá’s main ecological structure.</p>
 <p>Workshops with hundreds of participants helped define 32 integrated proximity projects. Together they work towards a 30-minute city through public space, care services, social services, mobility and local economies.</p>
 <p><b>The hard part:</b> some residents asked for things the land-use plan did not allow. I explained the plan in plain language and helped them look for alternatives.</p></div></div>
-<div class="pics ax"><figure><button><img src="img/decree-axon.jpg" style="mix-blend-mode:multiply" alt="Axonometric drawing of a creek park between city blocks with new public facilities"></button><figcaption class="cap">One of the 32 projects: a park and new facilities along the Zanjón de la Estrella creek. © District Planning Secretariat of Bogotá</figcaption></figure>
-<figure><button><img src="img/decree-map.jpg" alt="Printed map of the southeast sector with green, yellow and red routes and notes drawn by hand"></button><figcaption class="cap">Working map of the sector, marked up by hand. © District Planning Secretariat of Bogotá</figcaption></figure></div>
+<div class="pics ax"><figure><button><img src="img/decree-axon.jpg" style="mix-blend-mode:multiply" alt="Axonometric drawing of a creek park between city blocks with new public facilities"></button><figcaption class="cap">One of the 32 projects: a park and new facilities along the Zanjón de la Estrella creek<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/decree-map.jpg" alt="Printed map of the southeast sector with green, yellow and red routes and notes drawn by hand"></button><figcaption class="cap">Working map of the sector, marked up by hand<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
 </div></section>
 
 <section class="proj" id="dctib"><div class="in">
@@ -170,10 +171,10 @@ dialog button{font:inherit;font-weight:700;border:0;background:var(--lake);color
 <p>The plan makes three moves: a ring of green public space and transport around the district, Avenida Américas taken underground with a linear park above it, and links between the area’s existing activity clusters and the new headquarters.</p>
 <p>Around the building, four pedestrian plazas open the project to the city. Native and hardy plants give shade and strengthen local biodiversity with low to medium maintenance.</p></div></div>
 <div class="pics two">
-<figure><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park"></button><figcaption class="cap">Proposed building and its plazas. © Bermúdez Arquitectos and OMA</figcaption></figure>
-<figure><button><img src="img/dctib-aerial.jpg" alt="Aerial render of the district master plan"></button><figcaption class="cap">The master plan in the city. © Bermúdez Arquitectos and OMA</figcaption></figure>
-<figure><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses"></button><figcaption class="cap">Master plan layout. © Bermúdez Arquitectos and OMA</figcaption></figure>
-<figure><button><img src="img/dctib-planting.jpg" alt="Section showing the proposed tree species with Spanish and botanical names"></button><figcaption class="cap">Planting section with the proposed species. © Bermúdez Arquitectos and OMA</figcaption></figure>
+<figure><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park"></button><figcaption class="cap">Proposed building and its plazas<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/dctib-aerial.jpg" alt="Aerial render of the district master plan"></button><figcaption class="cap">The master plan in the city<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses"></button><figcaption class="cap">Master plan layout<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/dctib-planting.jpg" alt="Section showing the proposed tree species with Spanish and botanical names"></button><figcaption class="cap">Planting section with the proposed species<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 </div></div></section>
 
 <section class="proj" id="wetland" style="background:#f1f6fa"><div class="in">
@@ -183,16 +184,16 @@ dialog button{font:inherit;font-weight:700;border:0;background:var(--lake);color
 <p>It borrows the idea of the ecotone, the transition zone between two ecosystems, and uses it to organise the change from water to reserve, public facilities, green corridors and neighbourhood.</p>
 <p>The work moves through four scales, from the savanna to the building.</p></div></div>
 <div class="pics">
-<figure><button><img src="img/wetland-plan.jpg" style="mix-blend-mode:multiply" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway"></button><figcaption class="cap">The proposal: housing, parks and a public transport axis around the wetland</figcaption></figure>
-<figure><button><img src="img/wetland-ecotone.jpg" style="mix-blend-mode:multiply" alt="Diagram of a hard edge between wetland and city becoming a gradual transition"></button><figcaption class="cap">From a hard edge to a gradual transition between water and city</figcaption></figure>
-<figure class="one"><button><img src="img/wetland-history.jpg" style="mix-blend-mode:multiply" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015"></button><figcaption class="cap" style="text-align:center">Hills and wetlands in 1650 BC and in 2015. Data: elespectador.com, 2016</figcaption></figure>
+<figure><button><img src="img/wetland-plan.jpg" style="mix-blend-mode:multiply" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway"></button><figcaption class="cap">The proposal: housing, parks and a public transport axis around the wetland<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/wetland-ecotone.jpg" style="mix-blend-mode:multiply" alt="Diagram of a hard edge between wetland and city becoming a gradual transition"></button><figcaption class="cap">From a hard edge to a gradual transition between water and city<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="one"><button><img src="img/wetland-history.jpg" style="mix-blend-mode:multiply" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015"></button><figcaption class="cap" style="text-align:center">Hills and wetlands in 1650 BC and in 2015<sup><a href="#credits" aria-label="See image credits">*</a></sup>. Data: elespectador.com, 2016</figcaption></figure>
 </div></div></section>
 
 <section class="end" id="contact"><div class="in"><h2>Get in touch</h2>
 <p>I am open to new opportunities and collaborations in urban planning, public policy, research and urban design. Write to me by email or on LinkedIn. References are available on request.</p>
 <p class="links"><a href="mailto:acosta.bello@campus.tu-berlin.de">acosta.bello@campus.tu-berlin.de</a><a href="https://www.linkedin.com/in/natalia-carolina-acosta-bello-1817b9186/">LinkedIn</a></p></div></section>
 </main>
-<footer class="in"><p>Image credits: District Planning Secretariat of Bogotá (Brazo Salitre, Southeast Sector); Bermúdez Arquitectos and OMA (Science, Technology and Innovation District); Natalia Acosta Bello (header photo, Wetland and Housing).</p></footer>
+<footer class="in"><p id="credits">* Image credits: District Planning Secretariat of Bogotá; Bermúdez Arquitectos and OMA; Natalia Acosta Bello.</p></footer>
 <dialog id="view"><form method="dialog"><span id="cap"></span><button>Close</button></form><img id="full" alt=""></dialog>
 <script>
 {
@@ -200,7 +201,7 @@ dialog button{font:inherit;font-weight:700;border:0;background:var(--lake);color
   for (const b of document.querySelectorAll('.pics button')) b.addEventListener('click', () => {
     const i = b.querySelector('img');
     full.src = i.src; full.alt = i.alt;
-    cap.textContent = b.closest('figure').querySelector('figcaption').textContent;
+    cap.textContent = b.closest('figure').querySelector('figcaption').textContent.replace('*', '');
     view.showModal();
   });
   view.addEventListener('click', e => { if (e.target === view) view.close(); });
